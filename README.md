@@ -1,16 +1,24 @@
-## Hi there 👋
+# The Royal Time – TRT
 
-<!--
-**theroyaltime/theroyaltime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to the official profile of The Royal Time.
 
-Here are some ideas to get you started:
+We are an independent digital publication covering:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Artificial Intelligence
+- Technology and Innovation
+- Science and Space
+- World History
+- Global News
+- Life Tips
+
+## Our Mission
+
+Making knowledge accessible through clear,
+reliable and informative digital content.
+
+## Official Website
+
+[The Royal Time](https://theroyaltime.com/)
+
+Discover fascinating stories, historical insights,
+scientific discoveries and technology updates.
